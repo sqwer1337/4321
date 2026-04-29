@@ -1,0 +1,198 @@
+/* post.css */
+.posts-container {
+    margin-top: 20px;
+}
+
+.post-card {
+  background: #222224;
+  border-radius: 36px;
+  padding: 20px;
+  margin-bottom: 16px;
+  transition: all 0.2s ease;
+  display: flex;
+  gap: 15px;
+}
+
+.post-cont-wi {
+    position: relative;
+    width: calc(100% - 48px - 15px);
+}
+
+/* Шапка поста */
+.post-header {
+  margin-bottom: 16px;
+}
+
+.post-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-avatar {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #151518;
+}
+
+.post-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+}
+
+.post-author-info {
+  flex: 1;
+}
+
+.post-author-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.clan-badge {
+    color: rgba(255, 255, 255, 0.5);
+    background-color: #000000;
+    padding: 5px 10px;
+    border-radius: 50px;
+    font-size: 12px;
+}
+
+.author-link {
+  color: #ffffff;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.author-link:hover {
+    text-decoration: underline;
+}
+
+.post-date {
+  font-size: 14px;
+  color: #ffffff7c;
+  font-weight: 500;
+}
+
+/* Контент поста */
+.post-content {
+  margin-bottom: 20px;
+}
+
+.post-text {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #ffffff;
+  margin-bottom: 16px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.post-image-container {
+  margin-top: 12px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #151518;
+  cursor: pointer;
+  width: fit-content;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 100%;
+}
+
+.post-image {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.post-act {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+}
+
+/* Действия с постом */
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 40px;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.action-btn.liked {
+  color: #ff3b6f;
+}
+
+.action-btn.liked:hover {
+  color: #ff5c85;
+}
+
+.action-btn svg {
+  transition: transform 0.2s ease;
+}
+
+.action-btn:active svg {
+  transform: scale(0.95);
+}
+
+.action-btn span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Комментарии */
+.post-comments {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.comments-placeholder {
+  text-align: center;
+  padding: 20px;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 15px;
+  font-weight: 500;
+}
